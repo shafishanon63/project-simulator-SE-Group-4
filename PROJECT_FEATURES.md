@@ -7,3 +7,4 @@ Implemented Features
 
 -Share Handoff OTP with Donor
 
+- Register Donor Profile and Eligibility Status
